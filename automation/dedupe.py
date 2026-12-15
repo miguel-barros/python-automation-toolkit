@@ -1,4 +1,4 @@
-"""Remove duplicado sem bagunçar a ordem (set() sozinho não garante)."""
+"""Remove duplicates without scrambling the order (a bare set() won't keep it)."""
 from collections.abc import Hashable, Iterable
 from typing import TypeVar
 

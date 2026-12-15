@@ -1,4 +1,4 @@
-"""Total a CSV by category. Amounts are integer cents — floats for money, never again."""
+"""Total a CSV by category. Amounts are integer cents. Floats for money, never again."""
 import csv
 import sys
 from collections import defaultdict
